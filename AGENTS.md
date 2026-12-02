@@ -73,5 +73,6 @@ fxOGL is a software renderer/library for the Casio fx-CG50 SH-4A calculator, wit
 - Benchmark with repeatable scenes, fixed settings, warm/cold state recorded, and per-run data. Do not compare these scores directly with desktop glmark2.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent repository is `leofarhi/CasioMini3D`.
 
 This renderer is consumed by sibling fxGLMark/fxglxgears and contains adapted graphics concepts. Verify its true upstream origin before syncing, and coordinate API changes with those consumers.
